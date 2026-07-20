@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Siam Shibly Antar</title>
-<meta name="description" content="Siam Shibly Antar, PhD student in Computer Science at McGill University. Research in machine learning for environmental sensing, representation learning, and AI-driven cybersecurity.">
+<meta name="description" content="Siam Shibly Antar, PhD student in Computer Science at McGill University. Research in machine learning for environmental sensing, multimodal representation learning, and AI-driven cybersecurity.">
 <link rel="canonical" href="https://siamantar.com/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -67,7 +67,8 @@ a:focus-visible{outline:2px solid var(--teal); outline-offset:3px; border-radius
 }
 .rec-title a{text-decoration:none; color:var(--ink)}
 .rec-title a:hover{color:var(--teal-deep); text-decoration:underline}
-.rec-authors{margin:0 0 5px; font-size:14.5px; color:var(--ink-soft)}
+.rec-authors{margin:0 0 5px; font-size:14.5px; color:var(--muted)}
+.me{font-weight:600; color:var(--ink-soft)}
 .rec-venue{font-family:var(--mono); font-size:12.5px; color:var(--muted); margin:0 0 11px}
 .tag{
   display:inline-block; font-family:var(--mono); font-size:10.5px; letter-spacing:0.07em;
@@ -132,9 +133,9 @@ footer p{margin:0 0 6px}
     <p class="eyebrow">Research</p>
     <p class="lede">
       I work on machine learning for measurement-poor settings: estimating what instruments
-      do not observe, learning representations that stay useful under drift, and evaluating
-      both under protocols that do not leak. Recent work covers environmental sensing and
-      AI-driven cybersecurity.
+      do not observe, learning representations that hold up when a modality goes missing,
+      and evaluating both under protocols that do not leak. Recent work spans environmental
+      sensing, multimodal content safety, and AI-driven cybersecurity.
     </p>
   </section>
 
@@ -147,7 +148,7 @@ footer p{margin:0 0 6px}
         <h2 class="rec-title">
           <a href="/publications/cold-start-hyperlocal-pm25.html">Cold-Start Hyperlocal PM2.5: A Leakage-Controlled Comparison of Interpolation, Multimodal Fusion, and Contrastive Representation Learning</a>
         </h2>
-        <p class="rec-authors">Siam Shibly Antar, Syem Shibly Ador</p>
+        <p class="rec-authors"><span class="me">Siam Shibly Antar</span>, Syem Shibly Ador</p>
         <p class="rec-venue">2nd IEEE International Conference on Data Science and Geoinformatics (ICDSG)<span class="tag">Accepted</span></p>
         <div class="links">
           <a class="lnk" href="/publications/cold-start-hyperlocal-pm25.html">Details &amp; abstract</a>
@@ -156,16 +157,91 @@ footer p{margin:0 0 6px}
       </div>
     </article>
 
-    <!-- To add a paper: copy one <article class="rec"> block, create a matching
-         landing page under /publications/, and drop the PDF in /papers/.
-         Every paper needs its own landing page - Google Scholar reads the meta
-         tags there, and will not index a bare PDF that no page links to. -->
+    <article class="rec">
+      <div class="rec-year">2026</div>
+      <div>
+        <h2 class="rec-title">
+          <a href="https://dl.acm.org/doi/abs/10.1145/3774905.3795455">UniSafe: Modality-Agnostic Hateful Content Detection via Shared-Space Projection</a>
+        </h2>
+        <p class="rec-authors"><span class="me">Siam Shibly Antar</span>, Syem Shibly Ador, Steven H. H. Ding, Benjamin C. M. Fung</p>
+        <p class="rec-venue">Companion Proceedings of the ACM Web Conference 2026 (WWW &rsquo;26)</p>
+        <div class="links">
+          <a class="lnk" href="https://dl.acm.org/doi/abs/10.1145/3774905.3795455">ACM DL</a>
+          <a class="lnk" href="https://dmas.lab.mcgill.ca/fung/pub/AADF26mm4sg_preprint.pdf">Preprint PDF</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="rec">
+      <div class="rec-year">2026</div>
+      <div>
+        <h2 class="rec-title">
+          <a href="https://ieeexplore.ieee.org/abstract/document/11582769">SatCLIP-GNN: Cold-Start PM2.5 Forecasting with Satellite-Derived Location Priors</a>
+        </h2>
+        <p class="rec-authors"><span class="me">Siam Shibly Antar</span>, Syem Shibly Ador, Steven H. H. Ding, Benjamin C. M. Fung</p>
+        <p class="rec-venue">IEEE Mediterranean and Middle-East Geoscience and Remote Sensing Symposium (M2GARSS)</p>
+        <div class="links">
+          <a class="lnk" href="https://ieeexplore.ieee.org/abstract/document/11582769">IEEE Xplore</a>
+          <a class="lnk" href="https://dmas.lab.mcgill.ca/fung/pub/AADF26m2garss_preprint.pdf">Preprint PDF</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="rec">
+      <div class="rec-year">2025</div>
+      <div>
+        <h2 class="rec-title">
+          <a href="https://ieeexplore.ieee.org/abstract/document/11103589">Vulnerability Patch Verification for Military Software Systems Through AI-Driven Code-Level Rule Generation</a>
+        </h2>
+        <p class="rec-authors"><span class="me">Siam Shibly Antar</span>, Philippe Charland, Steven H. H. Ding, Benjamin C. M. Fung</p>
+        <p class="rec-venue">17th International Conference on Cyber Conflict (CyCon), IEEE, pp. 189&ndash;208</p>
+        <div class="links">
+          <a class="lnk" href="https://ieeexplore.ieee.org/abstract/document/11103589">IEEE Xplore</a>
+          <a class="lnk" href="https://dmas.lab.mcgill.ca/fung/pub/ACDF25cycon_preprint.pdf">Preprint PDF</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="rec">
+      <div class="rec-year">2025</div>
+      <div>
+        <h2 class="rec-title">
+          <a href="https://qspace.library.queensu.ca/bitstreams/15e89303-70b1-427b-9fb0-fb02984fae24/download">Pioneering Autonomous Penetration Testing with Large Language Models through Prompt Engineering and Agentic System Design</a>
+        </h2>
+        <p class="rec-authors"><span class="me">Siam Shibly Antar</span></p>
+        <p class="rec-venue">MSc thesis, Queen&rsquo;s University, Kingston, Canada</p>
+        <div class="links">
+          <a class="lnk" href="https://qspace.library.queensu.ca/bitstreams/15e89303-70b1-427b-9fb0-fb02984fae24/download">QSpace PDF</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="rec">
+      <div class="rec-year">2022</div>
+      <div>
+        <h2 class="rec-title">
+          <a href="https://dl.acm.org/doi/abs/10.1145/3579654.3579706">Idea Generation Using Transformer Decoder Models</a>
+        </h2>
+        <p class="rec-authors">Musammet Rafia Karim, <span class="me">Siam Shibly Antar</span>, Mohammad Ashrafuzzaman Khan</p>
+        <p class="rec-venue">5th International Conference on Algorithms, Computing and Artificial Intelligence (ACAI), ACM, pp. 1&ndash;5</p>
+        <div class="links">
+          <a class="lnk" href="https://dl.acm.org/doi/abs/10.1145/3579654.3579706">ACM DL</a>
+          <a class="lnk" href="https://dl.acm.org/doi/pdf/10.1145/3579654.3579706">PDF</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- Adding a paper you HOST: PDF into /papers/, a landing page into /publications/
+         carrying the citation_* meta tags, then a block here linking to both. Skipping
+         the landing page makes the PDF invisible to Google Scholar.
+         Adding a paper you only LINK to: just a block here. No landing page needed -
+         the publisher's record already carries the metadata. -->
 
   </section>
 
   <footer>
-    <p>Papers posted here are accepted author versions, shared under the terms of the
-       respective publisher agreements.</p>
+    <p>Papers hosted here are accepted author versions, shared under the terms of the
+       respective publisher agreements. Other entries link to the publisher of record.</p>
   </footer>
 
 </div>
