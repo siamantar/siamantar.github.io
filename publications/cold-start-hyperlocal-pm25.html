@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cold-Start Hyperlocal PM2.5: A Leakage-Controlled Comparison of Interpolation, Multimodal Fusion, and Contrastive Representation Learning</title>
+
+<!-- ============================================================
+     Google Scholar bibliographic metadata (Highwire Press tags).
+     citation_pdf_url is what links this page to the PDF; without it
+     the PDF is treated as having no metadata at all.
+     ============================================================ -->
+<meta name="citation_title" content="Cold-Start Hyperlocal PM2.5: A Leakage-Controlled Comparison of Interpolation, Multimodal Fusion, and Contrastive Representation Learning">
+<meta name="citation_author" content="Antar, Siam Shibly">
+<meta name="citation_author" content="Ador, Syem Shibly">
+<meta name="citation_publication_date" content="2026">
+<meta name="citation_conference_title" content="2nd International Conference on Data Science and Geoinformatics (ICDSG)">
+<meta name="citation_pdf_url" content="https://siamantar.com/papers/antar-ador-icdsg-2026-cold-start-hyperlocal-pm25.pdf">
+<meta name="citation_abstract_html_url" content="https://siamantar.com/publications/cold-start-hyperlocal-pm25.html">
+<meta name="citation_language" content="en">
+
+<meta name="description" content="A leakage-controlled cold-start benchmark for hyperlocal PM2.5 estimation, comparing spatial interpolation, supervised multimodal fusion, learned graph kriging, and contrastive representation learning.">
+<link rel="canonical" href="https://siamantar.com/publications/cold-start-hyperlocal-pm25.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#132028; --ink-soft:#41535C; --muted:#6B7C84;
+  --teal:#0F7D82; --teal-deep:#0A5B5F; --orange:#E07A14;
+  --paper:#F7F9F9; --card:#FFFFFF; --rule:#DFE7E7;
+  --display:"IBM Plex Serif",Georgia,serif;
+  --body:"IBM Plex Sans",system-ui,-apple-system,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--paper); color:var(--ink);
+  font-family:var(--body); font-size:16.5px; line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:760px; margin:0 auto; padding:0 24px}
+a{color:var(--teal-deep); text-underline-offset:2px; text-decoration-thickness:1px}
+a:hover{color:var(--orange)}
+a:focus-visible{outline:2px solid var(--teal); outline-offset:3px; border-radius:2px}
+
+.back{font-family:var(--mono); font-size:12.5px; display:inline-block; margin:26px 0 22px; text-decoration:none}
+.back:hover{text-decoration:underline}
+
+.paper-head{border-bottom:1px solid var(--rule); padding-bottom:24px}
+h1{
+  font-family:var(--display); font-weight:600; font-size:clamp(24px,3.9vw,31px);
+  line-height:1.25; letter-spacing:-0.012em; margin:0 0 16px;
+}
+.authors{margin:0 0 8px; font-size:16px; color:var(--ink-soft)}
+.venue{font-family:var(--mono); font-size:13px; color:var(--muted); margin:0 0 20px; line-height:1.6}
+.tag{
+  display:inline-block; font-family:var(--mono); font-size:10.5px; letter-spacing:0.07em;
+  text-transform:uppercase; color:var(--orange); border:1px solid var(--orange);
+  border-radius:2px; padding:1px 6px; margin-left:8px; vertical-align:1px;
+}
+.actions{display:flex; flex-wrap:wrap; gap:9px}
+.btn{
+  font-family:var(--mono); font-size:13px; text-decoration:none; border-radius:3px;
+  padding:8px 16px; border:1px solid var(--teal-deep); background:var(--teal-deep); color:#fff;
+}
+.btn:hover{background:var(--teal); border-color:var(--teal); color:#fff}
+.btn-quiet{background:var(--card); color:var(--teal-deep); border-color:var(--rule)}
+.btn-quiet:hover{background:#fff; border-color:var(--teal); color:var(--teal-deep)}
+
+.section{padding:28px 0; border-bottom:1px solid var(--rule)}
+.eyebrow{
+  font-family:var(--mono); font-size:11.5px; letter-spacing:0.14em;
+  text-transform:uppercase; color:var(--teal-deep); margin:0 0 14px;
+}
+.section p{margin:0 0 14px; max-width:66ch}
+.section p:last-child{margin-bottom:0}
+
+pre{
+  font-family:var(--mono); font-size:12.5px; line-height:1.6; background:var(--card);
+  border:1px solid var(--rule); border-radius:4px; padding:16px; overflow-x:auto; margin:0;
+  color:var(--ink-soft);
+}
+.notice{font-size:13.5px; color:var(--muted); line-height:1.6; margin:0; max-width:70ch}
+footer{padding:26px 0 44px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important; transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <a class="back" href="/">&larr; Siam Shibly Antar</a>
+
+  <header class="paper-head">
+    <h1>Cold-Start Hyperlocal PM2.5: A Leakage-Controlled Comparison of Interpolation, Multimodal Fusion, and Contrastive Representation Learning</h1>
+    <p class="authors">Siam Shibly Antar<sup>1</sup>, Syem Shibly Ador<sup>2</sup></p>
+    <p class="venue">
+      <sup>1</sup>School of Computer Science, McGill University, Montreal, Canada<br>
+      <sup>2</sup>School of Computer Science, Macquarie University, Sydney, Australia<br>
+      2nd IEEE International Conference on Data Science and Geoinformatics (ICDSG), November 2026<span class="tag">Accepted</span>
+    </p>
+    <div class="actions">
+      <a class="btn" href="/papers/antar-ador-icdsg-2026-cold-start-hyperlocal-pm25.pdf">Download PDF</a>
+      <a class="btn btn-quiet" href="#bibtex">BibTeX</a>
+    </div>
+  </header>
+
+  <section class="section">
+    <p class="eyebrow">Abstract</p>
+    <p>
+      Estimating PM2.5 at unmonitored locations during a wildfire smoke episode is usually framed
+      as a fusion problem. The goal is to produce a single estimate. This estimate combines three
+      data sources. The first source is sparse regulatory monitors. The second source is dense,
+      low-cost sensors. The third source is satellite aerosol retrievals. We test that framing
+      under a leakage-controlled cold-start protocol over the 2020 San Francisco Bay Area smoke
+      season, holding out each of the 15 reference monitors in turn and scoring the transfer to
+      the held-out site. The result is deflationary for the learned approaches. Classical spatial
+      interpolation is the strongest estimator: ordinary kriging reaches an RMSE of 6.10 ug/m^3,
+      against 8.39 for the best supervised tabular fusion and 7.39 for learned graph kriging under
+      the same protocol, and the ordering persists as the network is thinned and on smoke days.
+      Richer inputs do not narrow the gap. Variance-optimal reduction is statistically
+      indistinguishable from the supervised bottleneck at 15 folds, so no representation headroom
+      is detectable, an absent gap rather than proven equivalence. A reference-anchored contrastive
+      pilot aligns the modalities but does not become target-predictive: it fails to encode
+      concentration even in-sample, across eight seeds, which places the failure in the objective
+      and not in generalization. Among the inputs, the low-cost network carries the predictive
+      signal while satellite aerosol optical depth adds little, a non-confounded attribution from
+      train-time ablation and permutation importance rather than a missing-modality floor effect.
+      We present these as calibration findings for the monitored near field, not the far field, and
+      release the dataset assembly, protocol, and experiments for reproduction.
+    </p>
+  </section>
+
+  <section class="section" id="bibtex">
+    <p class="eyebrow">Cite</p>
+<pre>@inproceedings{antar2026coldstart,
+  author    = {Antar, Siam Shibly and Ador, Syem Shibly},
+  title     = {Cold-Start Hyperlocal {PM2.5}: A Leakage-Controlled Comparison of
+               Interpolation, Multimodal Fusion, and Contrastive Representation Learning},
+  booktitle = {Proc. 2nd IEEE International Conference on Data Science and
+               Geoinformatics (ICDSG)},
+  year      = {2026}
+}</pre>
+  </section>
+
+  <section class="section">
+    <p class="eyebrow">Version and rights</p>
+    <p class="notice">
+      This is the accepted author version, not the final published version. &copy;&nbsp;2026 IEEE.
+      Personal use of this material is permitted. Permission from IEEE must be obtained for all
+      other uses, in any current or future media, including reprinting or republishing this
+      material for advertising or promotional purposes, creating new collective works, for resale
+      or redistribution to servers or lists, or reuse of any copyrighted component of this work in
+      other works. The final published version will be available via IEEE Xplore.
+    </p>
+  </section>
+
+  <footer>
+    <a class="back" href="/">&larr; Back to publications</a>
+  </footer>
+
+</div>
+</body>
+</html>

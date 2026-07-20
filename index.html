@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Siam Shibly Antar</title>
+<meta name="description" content="Siam Shibly Antar, PhD student in Computer Science at McGill University. Research in machine learning for environmental sensing, representation learning, and AI-driven cybersecurity.">
+<link rel="canonical" href="https://siamantar.com/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#132028; --ink-soft:#41535C; --muted:#6B7C84;
+  --teal:#0F7D82; --teal-deep:#0A5B5F; --orange:#E07A14;
+  --paper:#F7F9F9; --card:#FFFFFF; --rule:#DFE7E7;
+  --display:"IBM Plex Serif",Georgia,serif;
+  --body:"IBM Plex Sans",system-ui,-apple-system,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--paper); color:var(--ink);
+  font-family:var(--body); font-size:16.5px; line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:760px; margin:0 auto; padding:0 24px}
+a{color:var(--teal-deep); text-underline-offset:2px; text-decoration-thickness:1px}
+a:hover{color:var(--orange)}
+a:focus-visible{outline:2px solid var(--teal); outline-offset:3px; border-radius:2px}
+
+/* ---- signature: sparse measurement field ---- */
+.field{width:100%; height:104px; display:block; margin-top:8px}
+
+/* ---- masthead ---- */
+.masthead{padding:24px 0 8px; border-bottom:1px solid var(--rule)}
+.name{
+  font-family:var(--display); font-weight:600; font-size:clamp(30px,5.6vw,42px);
+  letter-spacing:-0.015em; line-height:1.1; margin:0 0 10px;
+}
+.role{margin:0 0 4px; color:var(--ink-soft); font-size:16px}
+.affil{margin:0; color:var(--muted); font-size:15px}
+.contact{
+  font-family:var(--mono); font-size:13px; margin:16px 0 22px;
+  display:flex; flex-wrap:wrap; gap:6px 18px;
+}
+
+/* ---- sections ---- */
+.section{padding:30px 0; border-bottom:1px solid var(--rule)}
+.eyebrow{
+  font-family:var(--mono); font-size:11.5px; letter-spacing:0.14em;
+  text-transform:uppercase; color:var(--teal-deep); margin:0 0 16px;
+}
+.lede{margin:0; color:var(--ink-soft); max-width:62ch}
+
+/* ---- publication records ---- */
+.rec{display:grid; grid-template-columns:64px 1fr; gap:0 18px; padding:20px 0}
+.rec + .rec{border-top:1px solid var(--rule)}
+.rec-year{
+  font-family:var(--mono); font-size:13px; color:var(--teal-deep);
+  padding-top:3px; border-left:2px solid var(--teal); padding-left:11px;
+}
+.rec-title{
+  font-family:var(--display); font-weight:500; font-size:19px; line-height:1.35;
+  margin:0 0 7px; letter-spacing:-0.005em;
+}
+.rec-title a{text-decoration:none; color:var(--ink)}
+.rec-title a:hover{color:var(--teal-deep); text-decoration:underline}
+.rec-authors{margin:0 0 5px; font-size:14.5px; color:var(--ink-soft)}
+.rec-venue{font-family:var(--mono); font-size:12.5px; color:var(--muted); margin:0 0 11px}
+.tag{
+  display:inline-block; font-family:var(--mono); font-size:10.5px; letter-spacing:0.07em;
+  text-transform:uppercase; color:var(--orange); border:1px solid var(--orange);
+  border-radius:2px; padding:1px 6px; margin-left:8px; vertical-align:1px;
+}
+.links{display:flex; flex-wrap:wrap; gap:8px}
+.lnk{
+  font-family:var(--mono); font-size:12.5px; text-decoration:none;
+  border:1px solid var(--rule); background:var(--card); border-radius:3px;
+  padding:4px 11px; color:var(--teal-deep);
+}
+.lnk:hover{border-color:var(--teal); background:#fff}
+
+footer{padding:26px 0 44px; color:var(--muted); font-size:13.5px}
+footer p{margin:0 0 6px}
+
+@media (max-width:540px){
+  .rec{grid-template-columns:1fr; gap:0}
+  .rec-year{border-left:none; padding-left:0; border-top:2px solid var(--teal);
+            padding-top:6px; margin-bottom:9px; display:inline-block}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important; transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- signature: sparse monitors over an interpolated field -->
+  <svg class="field" viewBox="0 0 1200 104" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+    <g fill="none" stroke="#0F7D82" stroke-opacity="0.16" stroke-width="1">
+      <path d="M0,74 C130,52 232,86 348,64 C470,41 566,80 700,58 C838,35 946,72 1070,50 C1122,41 1166,46 1200,40"/>
+      <path d="M0,90 C142,72 250,98 372,80 C500,61 590,94 726,76 C860,58 966,88 1082,70 C1132,62 1170,64 1200,60"/>
+      <path d="M0,56 C120,34 244,68 356,46 C476,23 560,58 688,40 C820,21 934,52 1056,32 C1112,23 1164,28 1200,24"/>
+    </g>
+    <g fill="#0F7D82">
+      <circle cx="58" cy="70" r="3.1" fill-opacity="0.55"/><circle cx="147" cy="55" r="2.2" fill-opacity="0.34"/>
+      <circle cx="223" cy="80" r="2.6" fill-opacity="0.42"/><circle cx="311" cy="61" r="3.4" fill-opacity="0.6"/>
+      <circle cx="386" cy="49" r="2" fill-opacity="0.3"/><circle cx="470" cy="72" r="2.9" fill-opacity="0.48"/>
+      <circle cx="556" cy="57" r="2.3" fill-opacity="0.36"/><circle cx="640" cy="83" r="3.2" fill-opacity="0.52"/>
+      <circle cx="712" cy="52" r="2.1" fill-opacity="0.32"/><circle cx="798" cy="68" r="3" fill-opacity="0.5"/>
+      <circle cx="884" cy="44" r="2.4" fill-opacity="0.38"/><circle cx="962" cy="75" r="2.7" fill-opacity="0.44"/>
+      <circle cx="1044" cy="55" r="3.3" fill-opacity="0.56"/><circle cx="1128" cy="66" r="2.2" fill-opacity="0.34"/>
+    </g>
+    <g fill="#E07A14">
+      <circle cx="265" cy="38" r="3.6" fill-opacity="0.7"/>
+      <circle cx="748" cy="30" r="3.6" fill-opacity="0.7"/>
+      <circle cx="1006" cy="88" r="3.6" fill-opacity="0.7"/>
+    </g>
+  </svg>
+
+  <header class="masthead">
+    <h1 class="name">Siam Shibly Antar</h1>
+    <p class="role">PhD student, Computer Science</p>
+    <p class="affil">Data Mining and Security Lab, McGill University &middot; Montreal, Canada</p>
+    <div class="contact">
+      <a href="mailto:siam.antar@mail.mcgill.ca">siam.antar@mail.mcgill.ca</a>
+    </div>
+  </header>
+
+  <section class="section">
+    <p class="eyebrow">Research</p>
+    <p class="lede">
+      I work on machine learning for measurement-poor settings: estimating what instruments
+      do not observe, learning representations that stay useful under drift, and evaluating
+      both under protocols that do not leak. Recent work covers environmental sensing and
+      AI-driven cybersecurity.
+    </p>
+  </section>
+
+  <section class="section">
+    <p class="eyebrow">Publications</p>
+
+    <article class="rec">
+      <div class="rec-year">2026</div>
+      <div>
+        <h2 class="rec-title">
+          <a href="/publications/cold-start-hyperlocal-pm25.html">Cold-Start Hyperlocal PM2.5: A Leakage-Controlled Comparison of Interpolation, Multimodal Fusion, and Contrastive Representation Learning</a>
+        </h2>
+        <p class="rec-authors">Siam Shibly Antar, Syem Shibly Ador</p>
+        <p class="rec-venue">2nd IEEE International Conference on Data Science and Geoinformatics (ICDSG)<span class="tag">Accepted</span></p>
+        <div class="links">
+          <a class="lnk" href="/publications/cold-start-hyperlocal-pm25.html">Details &amp; abstract</a>
+          <a class="lnk" href="/papers/antar-ador-icdsg-2026-cold-start-hyperlocal-pm25.pdf">PDF</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- To add a paper: copy one <article class="rec"> block, create a matching
+         landing page under /publications/, and drop the PDF in /papers/.
+         Every paper needs its own landing page - Google Scholar reads the meta
+         tags there, and will not index a bare PDF that no page links to. -->
+
+  </section>
+
+  <footer>
+    <p>Papers posted here are accepted author versions, shared under the terms of the
+       respective publisher agreements.</p>
+  </footer>
+
+</div>
+</body>
+</html>
